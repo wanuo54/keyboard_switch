@@ -1,0 +1,8 @@
+给你个安卓小工具，点一下图标就在微信输入法和百度输入法小米版之间来回切，不用每次弹选择器。
+
+装法：
+1. 装 ImeSwitch-v1.3.apk（允许一次未知来源）
+2. 想一键切，电脑上执行一次（手机先开 USB 调试）：
+   adb shell pm grant com.dsh.imeswitch android.permission.WRITE_SECURE_SETTINGS
+   没有电脑就先凑合用，点一下会弹系统输入法选择器，多点一下而已。
+3. 装完长按图标可以改成别的两个输入法
